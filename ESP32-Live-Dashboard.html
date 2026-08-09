@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>ESP32 Environmental Monitor</title>
+
+<link rel="stylesheet" href="style.css">
+```
+
+</head>
+
+<body>
+
+```
+<header>
+    <h1>ESP32 Environmental Monitor</h1>
+    <p>Live Environmental Monitoring Dashboard</p>
+
+    <div id="connectionStatus" class="status offline">
+        🔴 Device Offline
+    </div>
+</header>
+
+<main>
+
+    <section class="dashboard">
+
+        <div class="card">
+            <div class="icon">🌡️</div>
+            <h2>Temperature</h2>
+            <div class="value">
+                <span id="temperature">--</span> °C
+            </div>
+            <p>DHT22 Sensor</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💧</div>
+            <h2>Humidity</h2>
+            <div class="value">
+                <span id="humidity">--</span> %
+            </div>
+            <p>DHT22 Sensor</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🟤</div>
+            <h2>MQ-7</h2>
+            <div class="value">
+                <span id="mq7">--</span>
+            </div>
+            <p>Gas Sensor</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🟢</div>
+            <h2>MQ-135</h2>
+            <div class="value">
+                <span id="mq135">--</span>
+            </div>
+            <p>Air Quality Sensor</p>
+        </div>
+
+    </section>
+
+    <section class="chart-section">
+
+        <h2>Live Sensor Monitoring</h2>
+
+        <div class="chart-container">
+
+            <canvas id="sensorChart"></canvas>
+
+        </div>
+
+    </section>
+
+    <section class="information">
+
+        <div>
+            <strong>Device:</strong>
+            <span id="deviceName">ESP32-WROOM-32</span>
+        </div>
+
+        <div>
+            <strong>Last Update:</strong>
+            <span id="lastUpdate">--</span>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>ESP32 IoT Environmental Monitoring System</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+```
+
+</body>
+</html>
